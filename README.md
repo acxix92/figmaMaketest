@@ -1,7 +1,7 @@
 
   # Online Drop Ship Site
 
-  This is a code bundle for Online Drop Ship Site. The original project is available at https://www.figma.com/design/d4upfe1Lnk32hUqfTVJXhx/Online-Drop-Ship-Site.
+  This is a code bundle for Online Drop Ship Site. 
 
   ## Running the code
 
